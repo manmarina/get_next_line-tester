@@ -1,0 +1,5 @@
+Hello
+World
+42 Tokyo
+
+Last line without newline
